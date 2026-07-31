@@ -1,1 +1,0 @@
-# Analisador-de-arquivo-log
